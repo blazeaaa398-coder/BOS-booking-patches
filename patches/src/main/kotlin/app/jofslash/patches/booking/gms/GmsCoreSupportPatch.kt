@@ -108,7 +108,7 @@ val gmsCoreSupportPatch = bytecodePatch(
             "is no longer signed by Booking.com. Needs MicroG-RE installed, with your Google " +
             "account added to it; without it the app works as before, and says so once. Also keeps " +
             "the maps, which then come from MicroG-RE, from crashing.",
-    default = true
+    default = false
 ) {
     category("App")
     compatibleWith(COMPATIBILITY_BOOKING)

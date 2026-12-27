@@ -1,8 +1,7 @@
 {
-  "created_at": "2026-12-09T11:20:45",
-  "description": "## [1.15.0](https://github.com/JoFSlash/morphe-patches/compare/v1.14.0...v1.15.0) (2026-12-09)\n\n### New features\n\n* YouTube Kids parent tools ([#139](https://github.com/JoFSlash/morphe-patches/issues/139)) ([38ea8d0](https://github.com/JoFSlash/morphe-patches/commit/38ea8d0870764b6b463883e48a466ecb2b298f75))",
-  "download_url": "https://github.com/JoFSlash/morphe-patches/releases/download/v1.15.0/patches-1.15.0.mpp",
+  "created_at": "2026-12-27T12:00:00",
+  "description": "BOS fork v1.18.1 - upstream JoFSlash v1.18.0 Booking.com changes only (Booking 71.8.2/71.7 support, GmsCore sign-in via Morphe MicroG 8 app.morphe.android.gms). All other apps stripped, incl. Mimo. GmsCore support default off in BOS; Block tracking and Remove unneeded permissions default on. Code re-audited, trackers blocked, no data collected. Not device-tested.",
+  "download_url": "https://github.com/blazeaaa398-coder/BOS-booking-patches/releases/download/v1.18.1/patches-1.18.1.mpp",
   "signature_download_url": "",
-  "version": "1.15.0",
-  "public_key": "6o26XXb4INiEloW0QBZMMvS5LpprhmdRvqs1F/4sLbQ="
+  "version": "1.18.1"
 }

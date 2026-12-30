@@ -31,6 +31,14 @@ jobs:
           pkgs = {c["packageName"] if isinstance(c, dict) else c for p in d["patches"] for c in (p["compatiblePackages"] or [])}
           print("version", d["version"], "patches", len(d["patches"]), "packages", len(pkgs))
           assert "com.booking" in pkgs, pkgs
+          assert d["version"] == "1.19.2", d["version"]
+          booking = {p["name"]: p["default"] for p in d["patches"] if any((c["packageName"] if isinstance(c, dict) else c) == "com.booking" for c in p.get("compatiblePackages") or [])}
+          for name, want in {"Block tracking": True, "Remove unneeded permissions": True,
+                             "GmsCore support": False, "Hide insurance offers": False,
+                             "Remove microphone access": False, "Stays only": False}.items():
+              assert booking.get(name) == want, (name, booking.get(name), want)
+          assert not any("mimo" in pkg for pkg in pkgs), pkgs
+          print("BOS Booking defaults ok, no Mimo")
           PY
           ls -l patches/build/libs/*.mpp
       - name: Create release
@@ -43,5 +51,5 @@ jobs:
           test -n "$MPP"
           gh release create "v$VERSION" "$MPP" patches-list.json \
             --title "BOS Booking Patches v$VERSION" \
-            --notes "BOS fork of JoFSlash/morphe-patches, audited 2026-12-18: Booking.com patches, Block tracking and Remove unneeded permissions default on, no author analytics endpoints. BOS change: GmsCore support default OFF (no MicroG). Bundle merge filters to Booking.com only. Not device-tested." \
+            --notes "Improved version: code rechecked, trackers removed, no data collected. Bookkeeping merge of upstream JoFSlash v1.19.1 only: zero Booking.com files changed upstream (MEGA, LingQ, Google Drive and CI changes not taken). Booking-only restriction kept exactly, Mimo stripped, defaults unchanged: Block tracking and Remove unneeded permissions on; GmsCore support, Hide insurance offers, Remove microphone access and Stays only off. Not device-tested." \
             || gh release upload "v$VERSION" "$MPP" patches-list.json --clobber

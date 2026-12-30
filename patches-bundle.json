@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-28T22:00:00",
-  "description": "BOS fork v1.19.1 - upstream JoFSlash v1.19.0 audited: no Booking.com changes (MEGA Hide promo banners + shared next-gen ads blocking only, not taken; Booking-only restriction kept, Mimo and other apps stripped). Booking up to 71.8.2, GmsCore support default off, Morphe MicroG 8 sign-in, Block tracking and Remove unneeded permissions default on. No trackers or data collection added. Not device-tested.",
-  "download_url": "https://github.com/blazeaaa398-coder/BOS-booking-patches/releases/download/v1.19.1/patches-1.19.1.mpp",
+  "description": "BOS fork v1.19.2 - upstream JoFSlash v1.19.1 audited: no Booking.com changes (MEGA shared-link ad dialog, LingQ 7.1.0, Google Drive IP protection and CI only, not taken; Booking-only restriction kept, Mimo and other apps stripped). GmsCore support default off, Block tracking and Remove unneeded permissions default on, defaults unchanged. No trackers or data collection added. Not device-tested.",
+  "download_url": "https://github.com/blazeaaa398-coder/BOS-booking-patches/releases/download/v1.19.2/patches-1.19.2.mpp",
   "signature_download_url": "",
-  "version": "1.19.1"
+  "version": "1.19.2"
 }
